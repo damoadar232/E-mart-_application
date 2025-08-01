@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Roboto", sans-serif;
+}
+body{
+  background-color: aliceblue;
+}
+.nav-section{
+  border: 1px solid black;
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  color: white;
+  height: 80px;
+}
+.search{
+  margin-left: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30%;
+}
+
+.Prosection{
+display: flex;
+background-color: white;
+
+}
+
+.ImgBox{
+ width: 80%;
+ padding-left: 20px;
+}
+
+.ProImage{
+  width: 80%;
+}
+.title h2{
+  
+  text-align: center;
+  margin: 20px;
+}
+.subMenu ul li{
+  margin: 25px;
+  list-style: none;
+
+}
+.subMenu{
+  background-color: gray;
+  color: azure;
+  height: 50px;
+  
+  
+}
+.subMenu ul{
+  display: inline-flex;
+}
+
+.pageSection{
+  display: grid;
+  grid-template-columns: repeat(4,300px);
+}
+.pageimg{
+  height: 250px;
+  width: 250px;
+}
+.pageimg img{
+  width: 100%;
+}
+
+.ind-image{
+  height: 500px;
+  width: 500px;
+}
+
+.ind-image img{
+  width: 100%;
+}
+
+.ind-section{
+  display: flex;
+}
+
+.ind-details{
+  padding: 20px;
+}
+
+.space{
+  margin: 10px;
+}
+
+.ind-details button{
+  background-color: orangered;
+  padding: 10px;
+  border-radius: 5px;
+  width: 10rem;
+  columns: white;
+}
+
+.fullpage{
+  display: flex;
+}
+
+.pro-selected{
+  width: 30%;
+  border: 1px solid black;
+}
+
+.pro-input input{
+  margin: 5px;
+}
